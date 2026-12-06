@@ -32,7 +32,7 @@ export function PlaylistCheckbox({ playlist, videoId }: PlaylistCheckboxProps) {
   return (
     <Label
       htmlFor={`save-${playlist.id}`}
-      className="flex cursor-pointer items-center gap-2 text-base"
+      className="flex cursor-pointer items-center gap-2 text-base/normal"
       title={`Clique para salvar o vídeo na playlist '${playlist.name}'${playlist.isPublic ? "" : " (privada)"}`}
     >
       {handleSaveVideo.status === "executing" ? (
