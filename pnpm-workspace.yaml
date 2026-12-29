@@ -7,8 +7,8 @@ trustPolicyExclude:
 shellEmulator: true
 
 permissions:
-  unused: prune
   rules: {}
+  unused: prune
 
 allowBuilds:
   "@clerk/shared": true
