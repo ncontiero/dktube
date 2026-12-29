@@ -6,6 +6,10 @@ trustPolicyExclude:
   - prisma@7.10.1
 shellEmulator: true
 
+permissions:
+  rules: {}
+  unused: prune
+
 allowBuilds:
   "@clerk/shared": true
   "@prisma/engines": true
